@@ -1,0 +1,66 @@
+{
+  "manifest_version": 3,
+  "name": "Binance Square Curator",
+  "version": "1.0.0",
+  "description": "Content Curation & Publishing System for Binance Square Write2Earn",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://www.binance.com/*",
+    "http://localhost:8080/*"
+  ],
+  "action": {
+    "default_popup": "src/popup/index.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "background": {
+    "service_worker": "service-worker-loader.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "js": [
+        "assets/scraper.ts-loader-DKAgJNiH.js"
+      ],
+      "matches": [
+        "https://www.binance.com/en/square/*"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "js": [
+        "assets/publisher.ts-loader-Bki0T_H8.js"
+      ],
+      "matches": [
+        "https://www.binance.com/en/square/*"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "https://www.binance.com/*"
+      ],
+      "resources": [
+        "assets/typing-CNYEU51m.js",
+        "assets/config-Cl7Eo8rM.js",
+        "assets/scraper.ts-CVni01zq.js",
+        "assets/publisher.ts-C51XRQ0C.js"
+      ],
+      "use_dynamic_url": false
+    }
+  ]
+}

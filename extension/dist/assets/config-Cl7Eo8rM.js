@@ -1,0 +1,1 @@
+const _="http://localhost:8080",s=`${_}/api/v1/rewrite`,I=50,A=150,E=15,N=25,T=300,t=800,o=2e3,a=5e3,c=3e3,P=1e4,R=200;export{R as M,a as P,s as R,P as S,A as T,o as a,c as b,I as c,t as d,T as e,N as f,E as g};

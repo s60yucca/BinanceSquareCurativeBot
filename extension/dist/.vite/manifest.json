@@ -1,0 +1,65 @@
+{
+  "../../../../../../@crx/manifest": {
+    "file": "assets/crx-manifest.js-ZkwQIuLx.js",
+    "name": "crx-manifest.js",
+    "src": "../../../../../../@crx/manifest",
+    "isEntry": true
+  },
+  "_config-Cl7Eo8rM.js": {
+    "file": "assets/config-Cl7Eo8rM.js",
+    "name": "config"
+  },
+  "_typing-CNYEU51m.js": {
+    "file": "assets/typing-CNYEU51m.js",
+    "name": "typing",
+    "imports": [
+      "_config-Cl7Eo8rM.js"
+    ]
+  },
+  "publisher.ts-loader.js": {
+    "file": "assets/publisher.ts-loader-Bki0T_H8.js",
+    "src": "publisher.ts-loader.js"
+  },
+  "scraper.ts-loader.js": {
+    "file": "assets/scraper.ts-loader-DKAgJNiH.js",
+    "src": "scraper.ts-loader.js"
+  },
+  "src/background/index.ts": {
+    "file": "assets/index.ts-BrSjo9fv.js",
+    "name": "index.ts",
+    "src": "src/background/index.ts",
+    "isEntry": true,
+    "imports": [
+      "_config-Cl7Eo8rM.js"
+    ]
+  },
+  "src/content/publisher.ts": {
+    "file": "assets/publisher.ts-C51XRQ0C.js",
+    "name": "publisher.ts",
+    "src": "src/content/publisher.ts",
+    "isEntry": true,
+    "imports": [
+      "_typing-CNYEU51m.js",
+      "_config-Cl7Eo8rM.js"
+    ]
+  },
+  "src/content/scraper.ts": {
+    "file": "assets/scraper.ts-CVni01zq.js",
+    "name": "scraper.ts",
+    "src": "src/content/scraper.ts",
+    "isEntry": true,
+    "imports": [
+      "_typing-CNYEU51m.js",
+      "_config-Cl7Eo8rM.js"
+    ]
+  },
+  "src/popup/index.html": {
+    "file": "assets/index.html-C9pH6Vau.js",
+    "name": "index.html",
+    "src": "src/popup/index.html",
+    "isEntry": true,
+    "css": [
+      "assets/index-DYztMvJ_.css"
+    ]
+  }
+}
